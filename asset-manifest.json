@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/travel-planner-react-app/static/css/main.59ffba49.css",
+    "main.js": "/travel-planner-react-app/static/js/main.a0a2f897.js",
+    "static/js/453.27d91cae.chunk.js": "/travel-planner-react-app/static/js/453.27d91cae.chunk.js",
+    "index.html": "/travel-planner-react-app/index.html",
+    "main.59ffba49.css.map": "/travel-planner-react-app/static/css/main.59ffba49.css.map",
+    "main.a0a2f897.js.map": "/travel-planner-react-app/static/js/main.a0a2f897.js.map",
+    "453.27d91cae.chunk.js.map": "/travel-planner-react-app/static/js/453.27d91cae.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.59ffba49.css",
+    "static/js/main.a0a2f897.js"
+  ]
+}
